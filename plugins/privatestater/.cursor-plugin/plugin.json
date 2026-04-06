@@ -1,0 +1,13 @@
+{
+  "name": "privatestater",
+  "displayName": "PrivateStater",
+  "version": "1.0.0",
+  "description": "Install or manage PrivateStater to your website with Cursor.",
+  "author": {
+    "name": "PrivateStater",
+    "email": "hello@privatestater.com"
+  },
+  "license": "MIT",
+  "keywords": ["cursor", "plugin", "privatestater", "analytics", "captcha", "feedback"],
+  "logo": "assets/Icon1024.png"
+}
